@@ -11,6 +11,18 @@ const HomePage = ({ mode }) => {
   return (
     <>
       <Row className="mb-2">
+        <Col>
+          <h1>Hello there</h1>
+          <p>
+            My name is Koji Inoue, a professional with strong a background in
+            ERP integrations and Software Development. Having a wide range of
+            interests and technical skills to offer you and your organization, I
+            am ready to tackle the next project and deliver well rounded
+            solutions with your team. Scroll down for more information.
+          </p>
+        </Col>
+      </Row>
+      <Row className="mb-2">
         <h2>I am a...</h2>
         {summaries.map((summary) => {
           const { photo, title, content } = summary;
