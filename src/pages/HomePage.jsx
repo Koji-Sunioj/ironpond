@@ -14,7 +14,7 @@ const HomePage = ({ mode }) => {
         <Col>
           <h1>Hello there</h1>
           <p>
-            My name is Koji Inoue, a professional with strong a background in
+            My name is Koji Inoue, a professional with a strong background in
             ERP integrations and Software Development. Having a wide range of
             interests and technical skills to offer you and your organization, I
             am ready to tackle the next project and deliver well rounded
